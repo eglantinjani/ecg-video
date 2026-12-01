@@ -1,0 +1,17 @@
+# videos and old tests
+videos/
+old/
+*.mp4
+*.mov
+
+# paper and presentation
+paper.pdf
+*.pptx
+
+# MATLAB
+*.asv
+*.mex*
+slprj/
+
+.DS_Store
+Thumbs.db
